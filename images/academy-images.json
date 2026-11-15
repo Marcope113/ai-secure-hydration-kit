@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "channel": "development",
+  "attacker": {
+    "id": "aisecure-kali-base",
+    "version": "1.0.0",
+    "vmName": "AISecure-Kali-Shared",
+    "file": "aisecure-kali-base-1.0.0.ova",
+    "sha256": null,
+    "url": null
+  },
+  "labs": [
+    {
+      "id": "linux-privesc",
+      "name": "Linux PrivEsc Techniques",
+      "attackerVersion": "1.0.0",
+      "target": {
+        "id": "aisecure-linux-privesc-debian",
+        "version": "1.0.0",
+        "vmName": "AISecure-Linux-PrivEsc-Debian",
+        "file": "aisecure-linux-privesc-debian-1.0.0.ova",
+        "sha256": null,
+        "url": null
+      },
+      "network": "aisecurelab",
+      "attackerIp": "10.4.4.100",
+      "targetIp": "10.4.4.101"
+    }
+  ]
+}
